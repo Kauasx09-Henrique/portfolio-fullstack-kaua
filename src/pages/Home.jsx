@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { ArrowRight, Github, Linkedin, Mail } from 'lucide-react'
+import { Lottie } from 'lottie-react'
 import '../styles/home.css'
 
 const Home = () => {
@@ -18,55 +19,17 @@ const Home = () => {
 
     return (
         <section id="home" className="home-white-premium">
-            <div className="geometric-clash-container">
-                <motion.div
-                    className="clash-panel panel-left"
-                    animate={{
-                        x: ["-100vw", "0vw", "0vw", "0vw"],
-                        y: ["0vh", "0vh", "0vh", "-100vh"]
-                    }}
-                    transition={{
-                        duration: 2.2,
-                        times: [0, 0.4, 0.6, 1],
-                        ease: [0.85, 0, 0.15, 1]
-                    }}
-                />
-
-                <motion.div
-                    className="clash-panel panel-right"
-                    animate={{
-                        x: ["100vw", "0vw", "0vw", "0vw"],
-                        y: ["0vh", "0vh", "0vh", "100vh"]
-                    }}
-                    transition={{
-                        duration: 2.2,
-                        times: [0, 0.4, 0.6, 1],
-                        ease: [0.85, 0, 0.15, 1]
-                    }}
-                />
-
-                <motion.div
-                    className="clash-flash"
-                    animate={{
-                        scaleY: [0, 1, 1, 0],
-                        opacity: [0, 1, 1, 0]
-                    }}
-                    transition={{
-                        duration: 0.6,
-                        times: [0, 0.2, 0.8, 1],
-                        ease: "circOut",
-                        delay: 0.8
-                    }}
-                />
-            </div>
-
             <div className="white-grid-bg" />
             <div className="white-gradient-overlay" />
+
+            <div className="home-watermark-logo" aria-hidden="true">
+                <Lottie src="/animacao/kh-logo.lottie.json" autoplay loop />
+            </div>
 
             <div className="container relative-z">
                 <div className="premium-content">
                     <motion.div
-                        custom={1.8}
+                        custom={0}
                         variants={fadeUp}
                         initial="hidden"
                         animate="visible"
@@ -77,7 +40,7 @@ const Home = () => {
                     </motion.div>
 
                     <motion.h1
-                        custom={1.9}
+                        custom={0.1}
                         className="premium-title"
                         variants={fadeUp}
                         initial="hidden"
@@ -87,7 +50,7 @@ const Home = () => {
                     </motion.h1>
 
                     <motion.h2
-                        custom={2.0}
+                        custom={0.2}
                         className="premium-subtitle"
                         variants={fadeUp}
                         initial="hidden"
@@ -97,17 +60,17 @@ const Home = () => {
                     </motion.h2>
 
                     <motion.p
-                        custom={2.1}
+                        custom={0.3}
                         className="premium-description"
                         variants={fadeUp}
                         initial="hidden"
                         animate="visible"
                     >
-                        Estagiário no Censipam e estudante de ADS. Especializado em construir arquiteturas escaláveis e experiências únicas utilizando React, NestJS e React Native.
+                        Analista de Suporte Júnior na Central IT, formado em ADS. Especializado em construir arquiteturas escaláveis e experiências únicas utilizando React, NestJS e React Native.
                     </motion.p>
 
                     <motion.div
-                        custom={2.2}
+                        custom={0.4}
                         className="premium-actions"
                         variants={fadeUp}
                         initial="hidden"

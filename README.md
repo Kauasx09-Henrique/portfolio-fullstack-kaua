@@ -63,7 +63,7 @@ npm run dev
 Desenvolvido por <strong>Kauã Henrique</strong>.
 
 
-Estagiário de Tecnologia no SENSIPAM e Desenvolvedor Full Stack.
+Analista de Suporte Júnior na Central IT e Desenvolvedor Full Stack.
 </p>
 <p align="center">
 <a href="https://kauahenriquedev.com.br">Website</a> •
