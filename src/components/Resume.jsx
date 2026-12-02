@@ -129,8 +129,8 @@ const Resume = () => {
     const [activeProfile, setActiveProfile] = useState(null)
     const [activeTitle, setActiveTitle] = useState('')
 
-    const devPdf = "/public/curriculo/dev/CV_Kaua_Henrique_FullStack (1).pdf"
-    const supportPdf = "/public/curriculo/suporte/CV_Kaua_Henrique_Suporte_Tecnico (1).pdf"
+    const devPdf = "/public/curriculo/dev/CV - Desenvolvedor - Kauã Henrique.pdf"
+    const supportPdf = "/public/curriculo/suporte/CV_Kaua_Henrique_Suporte_N1_N2.pdf"
 
     useEffect(() => {
         if (activeProfile) {
