@@ -7,7 +7,7 @@ const devData = {
     name: "KAUÃ HENRIQUE SANTOS DE ARAUJO",
     role: "Desenvolvedor Full Stack | Engenharia de Software",
     contact: "Brasília-DF | kauahenriquesx09@gmail.com | kauahenriquedev.com.br",
-    summary: "Desenvolvedor Full Stack de 21 anos, graduado em Análise e Desenvolvimento de Sistemas e atual estudante de Engenharia de Software. Especialista na criação de arquiteturas escaláveis, com forte atuação em Backend (PHP, Node.js, NestJS) e modelagem de Banco de Dados. Atualmente no CENSIPAM, componho a equipe de desenvolvimento do projeto DQBRN para o Exército Brasileiro, um painel estratégico voltado ao monitoramento de desastres ambientais, químicos, radiológicos e epidemiológicos.",
+    summary: "Desenvolvedor Full Stack de 21 anos, graduado em Análise e Desenvolvimento de Sistemas e atual estudante de Engenharia de Software. Especialista na criação de arquiteturas escaláveis, com forte atuação em Backend (PHP, Node.js, NestJS) e modelagem de Banco de Dados. Atualmente sou Analista de Suporte Júnior na Central IT. No estágio no CENSIPAM, compus a equipe de desenvolvimento do projeto DQBRN para o Exército Brasileiro, um painel estratégico voltado ao monitoramento de desastres ambientais, químicos, radiológicos e epidemiológicos.",
     skills: [
         "Backend: PHP 8+, Node.js, NestJS, Express.js.",
         "Banco de Dados: Modelagem Relacional, PostgreSQL, MySQL, Otimização de Queries.",
@@ -17,9 +17,15 @@ const devData = {
     ],
     experience: [
         {
+            company: "Central IT",
+            role: "Analista de Suporte Júnior",
+            period: "Atualmente",
+            tasks: []
+        },
+        {
             company: "CENSIPAM (Centro Operacional e Gestor da Amazônia)",
             role: "Estagiário de Desenvolvimento de Sistemas",
-            period: "01/2024 - Atualmente",
+            period: "Estágio concluído (início em 01/2024)",
             tasks: [
                 "Desenvolvimento e manutenção do painel estratégico DQBRN para o Exército Brasileiro, focado em desastres ambientais e químicos.",
                 "Implementação de lógicas de negócio complexas utilizando PHP e arquitetura de banco de dados.",
@@ -67,7 +73,7 @@ const supportData = {
     name: "KAUÃ HENRIQUE SANTOS DE ARAUJO",
     role: "Analista de Suporte Técnico & Sustentação de Sistemas",
     contact: "Brasília-DF | kauahenriquesx09@gmail.com | kauahenriquedev.com.br",
-    summary: "Profissional de TI (21 anos), formado em Análise e Desenvolvimento de Sistemas e graduando em Engenharia de Software. Possuo vasta experiência prática no CENSIPAM em ambientes de missão crítica. Especializado na sustentação de sistemas governamentais de alto impacto, como o projeto DQBRN do Exército Brasileiro. Destaco-me pela capacidade de leitura de código, análise aprofundada de bancos de dados (SQL) e resolução ágil de incidentes de infraestrutura e software (N1/N2).",
+    summary: "Profissional de TI (21 anos), formado em Análise e Desenvolvimento de Sistemas e graduando em Engenharia de Software. Atualmente Analista de Suporte Júnior na Central IT, com experiência prática anterior de estágio no CENSIPAM em ambientes de missão crítica. Especializado na sustentação de sistemas governamentais de alto impacto, como o projeto DQBRN do Exército Brasileiro. Destaco-me pela capacidade de leitura de código, análise aprofundada de bancos de dados (SQL) e resolução ágil de incidentes de infraestrutura e software (N1/N2).",
     skills: [
         "Sistemas Operacionais: Windows Avançado (Redes, Configuração), Linux (Terminal, Permissões).",
         "Banco de Dados: Consultas SQL avançadas para auditoria, relatórios e correção de inconsistências.",
@@ -77,9 +83,15 @@ const supportData = {
     ],
     experience: [
         {
+            company: "Central IT",
+            role: "Analista de Suporte Júnior",
+            period: "Atualmente",
+            tasks: []
+        },
+        {
             company: "CENSIPAM (Centro Operacional e Gestor da Amazônia)",
             role: "Estagiário de TI / Sustentação e Banco de Dados",
-            period: "01/2024 - Atualmente",
+            period: "Estágio concluído (início em 01/2024)",
             tasks: [
                 "Sustentação técnica do sistema DQBRN (Exército Brasileiro), garantindo alta disponibilidade do painel de monitoramento de desastres.",
                 "Execução de queries complexas em banco de dados para correção de falhas e extração de relatórios operacionais.",
@@ -117,8 +129,8 @@ const Resume = () => {
     const [activeProfile, setActiveProfile] = useState(null)
     const [activeTitle, setActiveTitle] = useState('')
 
-    const devPdf = "/public/curriculo/dev/CV_Kaua_Henrique_FullStack (1).pdf"
-    const supportPdf = "/public/curriculo/suporte/CV_Kaua_Henrique_Suporte_Tecnico (1).pdf"
+    const devPdf = "/public/curriculo/dev/CV - Desenvolvedor - Kauã Henrique.pdf"
+    const supportPdf = "/public/curriculo/suporte/CV_Kaua_Henrique_Suporte_N1_N2.pdf"
 
     useEffect(() => {
         if (activeProfile) {

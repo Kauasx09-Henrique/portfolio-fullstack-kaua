@@ -14,9 +14,16 @@ const Journey = () => {
     const trajectory = [
         {
             year: 'ATUAL',
-            title: 'Estagiário em Tecnologia',
+            title: 'Analista de Suporte Júnior',
+            location: 'Central IT',
+            description: 'Atuação em suporte de TI, com foco no atendimento aos usuários, diagnóstico de problemas e resolução de incidentes.',
+            icon: <Briefcase size={24} strokeWidth={1.5} />
+        },
+        {
+            year: '2026',
+            title: 'Estágio em Tecnologia',
             location: 'CENSIPAM',
-            description: 'Atuação estratégica no ecossistema tecnológico do órgão, com foco na otimização de operações, resolução de problemas complexos e desenvolvimento contínuo de soluções internas inovadoras.',
+            description: 'Estágio concluído, com atuação no ecossistema tecnológico do órgão, com foco na otimização de operações, resolução de problemas complexos e desenvolvimento contínuo de soluções internas inovadoras.',
             icon: <Briefcase size={24} strokeWidth={1.5} />
         },
         {

@@ -44,7 +44,7 @@ const About = () => {
                             Sou <strong>Kauã Henrique</strong>, desenvolvedor de 21 anos residente em Brasília. Sou formado em Análise e Desenvolvimento de Sistemas e atualmente curso o bacharelado em Engenharia de Software.
                         </p>
                         <p>
-                            Atuo no <strong>CENSIPAM</strong> aplicando meus conhecimentos em PHP e Banco de Dados. Tenho muito orgulho de integrar o desenvolvimento do <strong>DQBRN</strong>, um painel estratégico para o Exército Brasileiro focado no monitoramento e gestão de desastres ambientais, químicos, radiológicos e epidemiológicos.
+                            Atuo como <strong>Analista de Suporte Júnior</strong> na <strong>Central IT</strong>. Antes, no estágio no <strong>CENSIPAM</strong>, apliquei meus conhecimentos em PHP e Banco de Dados e tive muito orgulho de integrar o desenvolvimento do <strong>DQBRN</strong>, um painel estratégico para o Exército Brasileiro focado no monitoramento e gestão de desastres ambientais, químicos, radiológicos e epidemiológicos.
                         </p>
                     </motion.div>
 
@@ -57,8 +57,8 @@ const About = () => {
                     >
                         <Briefcase size={28} className="bento-icon" />
                         <div>
-                            <span className="bento-label">Atuação Estratégica</span>
-                            <span className="bento-value">CENSIPAM | DQBRN</span>
+                            <span className="bento-label">Atuação Atual</span>
+                            <span className="bento-value">Central IT | Suporte Jr</span>
                         </div>
                         <ArrowUpRight size={20} className="bento-arrow" />
                     </motion.div>
